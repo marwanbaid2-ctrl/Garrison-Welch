@@ -6,7 +6,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 // --- DATABASE SELECTION LOGIC ---
-// If DB_HOST is defined, we assume the user wants to use MySQL (Local XAMPP/WAMP)
+// If DB_HOST is defined, we assume the user wants to use MySQL (Local XAMPp/WAMP)
 const useMySQL = !!process.env.DB_HOST;
 
 let db: any;
@@ -19,10 +19,10 @@ if (useMySQL) {
   console.log('-------------------------------------------');
   
   db = mysql.createPool({
-    host: process.env.DB_HOST || 'localhost',
-    user: process.env.DB_USER || 'root',
-    password: process.env.DB_PASSWORD || '',
-    database: process.env.DB_NAME || 'hotel_db',
+    host: process.env.DB_HOST || 'hotel.digitallyfox.com',
+    user: process.env.DB_USER || 'rootbaid',
+    password: process.env.DB_PASSWORD || 'hotel_baid',
+    database: process.env.DB_NAME || 'hotel_baid',
     waitForConnections: true,
     connectionLimit: 10,
     queueLimit: 0
