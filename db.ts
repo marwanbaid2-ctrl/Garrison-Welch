@@ -6,7 +6,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 // --- DATABASE SELECTION LOGIC ---
-// If DB_HOST is defined, we assume the user wants to use MySQL (Local XAMPP/WAMP)
+// If DB_HOST is defined, we assume the user wants to use MySQL (Local XAMPp/WAMP)
 const useMySQL = !!process.env.DB_HOST;
 
 let db: any;
